@@ -8,7 +8,6 @@ Contenu :
   Traduction-Francaise.sh        <- lanceur Linux / Steam Deck (menu : installer, desinstaller, etat)
   Traduction-Francaise.bat       <- lanceur Windows (menu : installer, desinstaller, etat)
   Traduction-Francaise.ps1       <- script appele par le .bat
-  GUIDE-STEAM.md                 <- guide complet a copier dans un guide Steam
 
 Le lanceur trouve le dossier du jeu tout seul, copie les 3 fichiers du mod
 dans MamasSleepingAngels/Windows/Blaster/Content/Paks, et sait aussi les retirer.
@@ -49,8 +48,6 @@ WINDOWS
     Traduction-Francaise.bat uninstall
     Traduction-Francaise.bat status
     Traduction-Francaise.bat install --path "D:\SteamLibrary\steamapps\common\MamasSleepingAngels\Windows\Blaster\Content\Paks"
-
-Guide complet (a copier dans un guide Steam) : GUIDE-STEAM.md
 
 REGLES
   - Fermer le jeu avant d'installer ou de desinstaller.
